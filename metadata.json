@@ -1,0 +1,8 @@
+{
+  "name": "Done by Day",
+  "description": "A personal daily planner to organize tasks by due date, track today's progress, and visibly cross off finished items.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
